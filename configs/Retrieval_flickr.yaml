@@ -1,0 +1,10 @@
+# Flickr30K retrieval config for the MARP supplementary release.
+#
+# Paths that are relative are resolved against the repository root (the parent
+# of this configs/ directory). `image_root` is expanded from the environment by
+# taskbank/config.py, so no machine-specific absolute path is baked in here.
+# See env.sh.example at the repository root.
+train_file: './data_annotation/flickr30k_train.json'
+val_file: './data_annotation/flickr30k_val.json'
+test_file: './data_annotation/flickr30k_test.json'
+image_root: '${FLICKR_IMAGE_ROOT}'

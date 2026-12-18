@@ -1,0 +1,9 @@
+# User-specific path configuration — copy env.sh.example instead of committing this.
+env.sh
+
+__pycache__/
+*.py[cod]
+
+# Local run outputs, if you point MARP_WORK_ROOT inside the repository.
+outputs/
+_cache_clip/

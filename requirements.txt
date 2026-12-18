@@ -1,0 +1,22 @@
+# MARP — supplementary code dependencies.
+#
+# A CUDA-capable GPU is required for anything beyond the annotation check.
+# Install with:  pip install -r requirements.txt
+#
+# torch/torchvision: pick the build matching your CUDA version from
+#   https://pytorch.org/get-started/locally/
+# The pinned minimums below are the versions used for the reported results.
+
+torch>=2.1.0
+torchvision>=0.16.0
+
+# Used only for the CLIP BPE tokenizer vocabulary
+# (CLIPTokenizer.from_pretrained("openai/clip-vit-base-patch32")). The vision and
+# text towers are the vendored OpenAI implementation under models/clip/, which is
+# loaded from a local checkpoint - no HuggingFace model is downloaded.
+transformers>=4.39.0
+
+tqdm>=4.66.0
+Pillow>=10.0.0
+numpy>=1.24.0
+PyYAML>=6.0.0
